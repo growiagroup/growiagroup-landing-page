@@ -1,9 +1,8 @@
 ---
-import { Picture } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
 import Eyebrow from '@/components/ui/Eyebrow.astro';
 import Section from '@/components/ui/Section.astro';
-import heroImage from '@/assets/images/hero-office.webp';
+import heroImage from '@/assets/images/hero-team.webp';
 import { hero } from '@/data/hero';
 import { site } from '@/config/site';
 ---
@@ -32,16 +31,15 @@ import { site } from '@/config/site';
 
   <div class="relative w-full max-w-[460px] justify-self-center mb-6">
     <div class="relative aspect-[3/4] overflow-hidden rounded-sm bg-stone">
-      <Picture
-        src={heroImage}
+      {/* Fotografia sa používa v dodanej veľkosti a kvalite, bez prekódovania. */}
+      <img
+        src={heroImage.src}
+        width={heroImage.width}
+        height={heroImage.height}
         alt={hero.image.alt}
-        widths={[400, 600, 800]}
-        sizes="(max-width: 520px) 100vw, 460px"
-        formats={['avif']}
-        fallbackFormat="webp"
-        pictureAttributes={{ class: 'block w-full h-full' }}
         loading="eager"
         fetchpriority="high"
+        decoding="async"
         class="block w-full h-full object-cover"
       />
     </div>

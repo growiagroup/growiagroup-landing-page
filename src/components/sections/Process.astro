@@ -4,7 +4,7 @@ import Button from '@/components/ui/Button.astro';
 import Eyebrow from '@/components/ui/Eyebrow.astro';
 import Section from '@/components/ui/Section.astro';
 import SectionHeading from '@/components/ui/SectionHeading.astro';
-import handshake from '@/assets/images/handshake.webp';
+import outcomeImage from '@/assets/images/outcome-founders.webp';
 import { process } from '@/data/process';
 import { site } from '@/config/site';
 ---
@@ -33,7 +33,7 @@ import { site } from '@/config/site';
   <div class="mt-[clamp(48px,6vw,80px)] flex flex-wrap gap-x-[clamp(28px,4vw,56px)] gap-y-8 items-center">
     <div class="flex-[0_1_240px] aspect-[4/5] overflow-hidden rounded-sm">
       <Picture
-        src={handshake}
+        src={outcomeImage}
         alt={process.outcome.image.alt}
         widths={[240, 480]}
         sizes="240px"

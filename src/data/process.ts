@@ -33,6 +33,6 @@ export const process = {
   outcome: {
     eyebrow: 'Čo od nás dostanete',
     title: 'Nové obchodné príležitosti. Relevantné kontakty. Viac priestoru na predaj.',
-    image: { alt: 'Detail podania ruky pri obchodnom stretnutí' },
+    image: { alt: 'Podanie rúk zakladateliek Growia Group s notebookom v ruke' },
   },
 } as const;
