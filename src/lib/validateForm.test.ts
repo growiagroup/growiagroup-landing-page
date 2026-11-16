@@ -3,7 +3,7 @@ import { consultation } from '@/data/consultation';
 import { isValid, validateForm } from './validateForm';
 
 const m = consultation.form.fields;
-const valid = { name: 'Jana Nováková', email: 'jana@firma.sk', company: 'Firma s.r.o.' };
+const valid = { name: 'Jana Nováková', email: 'jana@firma.sk', phone: '+421 900 123 456', company: 'Firma s.r.o.' };
 
 describe('validateForm', () => {
   it('accepts a complete, well-formed submission', () => {
@@ -31,9 +31,23 @@ describe('validateForm', () => {
     expect(validateForm({ ...valid, email: '  meno@mail.firma.sk ' })).toEqual({});
   });
 
+  it('distinguishes empty phone from malformed phone', () => {
+    expect(validateForm({ ...valid, phone: '' }).phone).toBe(m.phone.errorEmpty);
+    expect(validateForm({ ...valid, phone: '   ' }).phone).toBe(m.phone.errorEmpty);
+    expect(validateForm({ ...valid, phone: '0900 123' }).phone).toBe(m.phone.errorFormat);
+    expect(validateForm({ ...valid, phone: 'zavolajte mi' }).phone).toBe(m.phone.errorFormat);
+    expect(validateForm({ ...valid, phone: '0900 123 456 x' }).phone).toBe(m.phone.errorFormat);
+  });
+
+  it('accepts common Slovak phone formats', () => {
+    expect(validateForm({ ...valid, phone: '0900123456' })).toEqual({});
+    expect(validateForm({ ...valid, phone: ' +421 900 123 456 ' })).toEqual({});
+    expect(validateForm({ ...valid, phone: '+421 (2) 123-456-789' })).toEqual({});
+  });
+
   it('reports all invalid fields at once', () => {
-    const errors = validateForm({ name: '', email: 'meno@firma', company: '' });
-    expect(Object.keys(errors).sort()).toEqual(['company', 'email', 'name']);
+    const errors = validateForm({ name: '', email: 'meno@firma', phone: '', company: '' });
+    expect(Object.keys(errors).sort()).toEqual(['company', 'email', 'name', 'phone']);
     expect(isValid(errors)).toBe(false);
   });
 });

@@ -104,7 +104,7 @@ export const privacyPage: LegalPage = {
         },
         {
           term: 'Údaje súvisiace so žiadosťou o konzultáciu',
-          text: 'Najmä údaje odoslané cez formulár žiadosti o konzultáciu – meno a priezvisko, firemný e-mail, názov spoločnosti a nepovinný údaj o oblasti, v ktorej potrebujete posilniť obchodné aktivity – a ďalšie informácie, ktoré nám poskytnete pri príprave konzultácie.',
+          text: 'Najmä údaje odoslané cez formulár žiadosti o konzultáciu – meno a priezvisko, firemný e-mail, telefónne číslo, názov spoločnosti a nepovinný údaj o oblasti, v ktorej potrebujete posilniť obchodné aktivity – a ďalšie informácie, ktoré nám poskytnete pri príprave konzultácie.',
         },
         {
           term: 'Zmluvné a fakturačné údaje',
@@ -129,7 +129,7 @@ export const privacyPage: LegalPage = {
         'Spracúvané údaje: IP adresa, technické údaje zariadenia, serverové logy, nevyhnutné cookies. Právny základ: oprávnený záujem prevádzkovateľa na bezpečnej a funkčnej prevádzke webovej stránky. Doba uchovávania: spravidla počas doby nevyhnutnej na zabezpečenie prevádzky a bezpečnosti webu, najčastejšie niekoľko dní až mesiacov v závislosti od nastavení hostingu a bezpečnostných nástrojov.',
         { subheading: '5.2 Vybavenie žiadosti o konzultáciu a inej komunikácie' },
         'Ak nás kontaktujete prostredníctvom formulára žiadosti o konzultáciu, e-mailu, telefónu alebo iným spôsobom, spracúvame vaše údaje na účely vybavenia vašej požiadavky – najmä dohodnutia termínu úvodnej konzultácie, prípravy ponuky a odpovede na vaše otázky.',
-        'Spracúvané údaje: meno a priezvisko, e-mail, názov spoločnosti, oblasť záujmu, obsah komunikácie. Právny základ: predzmluvné rokovanie, ak dopyt smeruje k uzatvoreniu zmluvy; v ostatných prípadoch oprávnený záujem na vybavení komunikácie. Doba uchovávania: počas vybavovania dopytu a následne primeranú dobu, spravidla najviac 12 mesiacov od poslednej komunikácie, ak nedôjde k uzatvoreniu zmluvy alebo nevznikne iný zákonný dôvod na dlhšie uchovávanie.',
+        'Spracúvané údaje: meno a priezvisko, e-mail, telefónne číslo, názov spoločnosti, oblasť záujmu, obsah komunikácie. Právny základ: predzmluvné rokovanie, ak dopyt smeruje k uzatvoreniu zmluvy; v ostatných prípadoch oprávnený záujem na vybavení komunikácie. Doba uchovávania: počas vybavovania dopytu a následne primeranú dobu, spravidla najviac 12 mesiacov od poslednej komunikácie, ak nedôjde k uzatvoreniu zmluvy alebo nevznikne iný zákonný dôvod na dlhšie uchovávanie.',
         { subheading: '5.3 Poskytovanie služieb obchodnej podpory' },
         'Ak sa stanete naším klientom, spracúvame osobné údaje vašich kontaktných osôb potrebné na uzatvorenie a plnenie zmluvy o spolupráci – najmä na nastavenie spolupráce, priebežnú komunikáciu, reporting a vyhodnocovanie výsledkov.',
         'Spracúvané údaje: identifikačné údaje, kontaktné údaje, údaje o dohodnutom rozsahu spolupráce, zmluvná dokumentácia a komunikácia. Právny základ: plnenie zmluvy, prípadne oprávnený záujem, ak kontaktná osoba nie je zmluvnou stranou. Doba uchovávania: počas trvania zmluvného vzťahu a následne počas doby potrebnej na ochranu právnych nárokov, spravidla 3 až 5 rokov, ak právne predpisy nevyžadujú dlhšiu dobu uchovávania.',

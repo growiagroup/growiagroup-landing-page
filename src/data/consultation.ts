@@ -21,6 +21,12 @@ export const consultation = {
         errorFormat:
           'E-mail nemá správny tvar. Skontrolujte, či obsahuje @ a doménu, napríklad meno@firma.sk.',
       },
+      phone: {
+        label: 'Telefónne číslo',
+        hint: 'Číslo, na ktorom vás zastihneme v pracovnej veci.',
+        errorEmpty: 'Zadajte telefónne číslo, na ktorom vás zastihneme.',
+        errorFormat: 'Telefónne číslo nemá správny tvar, napríklad +421 900 123 456.',
+      },
       company: { label: 'Názov spoločnosti', error: 'Zadajte názov spoločnosti.' },
       challenge: {
         legend: 'V ktorej oblasti potrebujete posilniť obchodné aktivity?',

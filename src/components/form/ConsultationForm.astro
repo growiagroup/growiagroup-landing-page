@@ -53,6 +53,16 @@ const f = consultation.form;
       autocomplete="email"
       required
     />
+    <FormField
+      id="glp-phone"
+      name="phone"
+      type="tel"
+      inputmode="tel"
+      label={f.fields.phone.label}
+      hint={f.fields.phone.hint}
+      autocomplete="tel"
+      required
+    />
     <FormField id="glp-company" name="company" label={f.fields.company.label} autocomplete="organization" required />
 
     <fieldset class="m-0 p-0 border-0 min-w-0 flex flex-col gap-2">
@@ -99,6 +109,7 @@ const f = consultation.form;
   const labels: Record<FormField, string> = {
     name: consultation.form.fields.name.label,
     email: consultation.form.fields.email.label,
+    phone: consultation.form.fields.phone.label,
     company: consultation.form.fields.company.label,
   };
 
@@ -121,6 +132,7 @@ const f = consultation.form;
     const values = () => ({
       name: input('name').value,
       email: input('email').value,
+      phone: input('phone').value,
       company: input('company').value,
     });
 
