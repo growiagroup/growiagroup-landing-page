@@ -52,7 +52,7 @@
   CookieConsent.run({
     cookie: { name: consentCookie.name, expiresAfterDays: consentCookie.expiresAfterDays },
     guiOptions: {
-      consentModal: { layout: 'box', position: 'bottom left', equalWeightButtons: true, flipButtons: false },
+      consentModal: { layout: 'box', position: 'bottom center', equalWeightButtons: false, flipButtons: false },
       preferencesModal: { layout: 'box', equalWeightButtons: true, flipButtons: false },
     },
     categories,
@@ -107,6 +107,19 @@
     --cc-btn-border-radius: 4px;
     --cc-pm-toggle-border-radius: 999px;
     --cc-modal-transition-duration: 0.2s;
+  }
+  /* Úvodná lišta: biele pozadie a šírka 600 px (na mobile ju knižnica roztiahne na celú šírku) */
+  #cc-main .cm.cm--box {
+    --cc-bg: #ffffff;
+    max-width: 600px;
+  }
+  /* „Prijať všetky" a „Iba nevyhnutné" vedľa seba; na mobile ich knižnica necháva pod sebou */
+  #cc-main .cm.cm--box .cm__btn-group:first-child {
+    grid-auto-flow: column;
+    column-gap: 0.375rem;
+  }
+  #cc-main .cm.cm--box .cm__btn-group:first-child .cm__btn + .cm__btn {
+    margin-top: 0;
   }
   #cc-main .cm__title,
   #cc-main .pm__title {
